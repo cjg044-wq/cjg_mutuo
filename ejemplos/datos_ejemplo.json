@@ -1,0 +1,32 @@
+{
+  "ciudad": "Córdoba",
+  "provincia": "Córdoba",
+  "jurisdiccion": "Córdoba",
+  "fecha_contrato": "2026-12-15",
+  "fecha_transferencia": "2026-12-15",
+  "mutuante": {
+    "nombre": "Juan Carlos Pérez",
+    "sexo": "M",
+    "dni": "20.123.456",
+    "cuil": "20-20123456-7",
+    "domicilio": "Av. Colón 1234, barrio Centro, ciudad de Córdoba, provincia de Córdoba",
+    "cbu": "0000000000000000000001"
+  },
+  "mutuario": {
+    "nombre": "María Laura Gómez",
+    "sexo": "F",
+    "dni": "35.654.321",
+    "cuil": "27-35654321-4",
+    "domicilio": "Belgrano 567, barrio Güemes, ciudad de Córdoba, provincia de Córdoba",
+    "cbu": "0000000000000000000002"
+  },
+  "monto": 1500000,
+  "devolucion": {
+    "tipo": "cuotas",
+    "cantidad": 6,
+    "primer_vencimiento": "2027-02-10"
+  },
+  "interes": null,
+  "cancelacion_anticipada": true,
+  "clausulas_extra": []
+}
